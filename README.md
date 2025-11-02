@@ -1,4 +1,4 @@
-# 🖼️ Interactive Image Slider Project
+# Image-Slider
 
 A modern, fully responsive image slider built with HTML, CSS, and JavaScript. This project features smooth transitions, automatic slideshow, keyboard navigation, and an intuitive user interface.
 
@@ -216,4 +216,3 @@ In the CSS section:
 - **Desktop** (769px+): Full-size slider (500px height)
 - **Tablet** (481px - 768px): Medium slider (350px height)
 - **Mobile** (≤480px): Compact slider (250px height)
-
