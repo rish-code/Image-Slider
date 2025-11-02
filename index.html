@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Slider Project</title>
+    <link rel="stylesheet" href="style.css">  
+   
+</head>
+<body>
+    <!-- Main slider container -->
+    <div class="slider-container">
+        <div class="slider-header">
+            <h1>🖼️ Interactive Image Slider</h1>
+            <p>Navigate through beautiful images using controls or auto-play</p>
+        </div>
+
+        <!-- Image display wrapper -->
+        <div class="slider-wrapper">
+            <!-- Images will be dynamically inserted here -->
+            <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1200&h=800&fit=crop" alt="Mountain landscape" class="slider-image active">
+            <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=1200&h=800&fit=crop" alt="Forest path" class="slider-image">
+            <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=1200&h=800&fit=crop" alt="Sunset over water" class="slider-image">
+            <img src="https://images.unsplash.com/photo-1472214103451-9374bd1c798e?w=1200&h=800&fit=crop" alt="Desert landscape" class="slider-image">
+            <img src="https://images.unsplash.com/photo-1475924156734-496f6cac6ec1?w=1200&h=800&fit=crop" alt="Ocean waves" class="slider-image">
+
+            <!-- Previous button -->
+            <button class="slider-btn prev-btn" aria-label="Previous image">❮</button>
+            
+            <!-- Next button -->
+            <button class="slider-btn next-btn" aria-label="Next image">❯</button>
+
+            <!-- Dots navigation indicator -->
+            <div class="slider-dots"></div>
+        </div>
+
+        <div class="slider-controls">
+            <button class="control-btn play-pause-btn">⏸️ Pause</button>
+            <div class="image-counter">
+                <span class="current-slide">1</span> / <span class="total-slides">5</span>
+            </div>
+        </div>
+    </div>
+ <script src="script.js"></script>
+</body>
+</html>
