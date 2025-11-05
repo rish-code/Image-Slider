@@ -183,7 +183,7 @@ In the CSS section:
 - **Mobile** (≤480px): Compact slider (250px height)
 
 
-##👨‍💻 Author
+## 👨‍💻 Author
 
 Rishabh Kumar
 🎓 CSE Student | 💼 Intern at Unified Mentor
