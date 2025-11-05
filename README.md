@@ -38,41 +38,6 @@ A modern, fully responsive image slider built with HTML, CSS, and JavaScript. Th
 - **Tablet View**: 350px height with medium-sized controls
 - **Mobile View**: 250px height with compact navigation
 
-## 💻 Technologies Used
-
-- **HTML5** - Semantic markup structure
-- **CSS3** - Modern styling with Flexbox, Grid, and animations
-- **JavaScript (ES6)** - Interactive functionality and DOM manipulation
-- **Unsplash API** - High-quality free images
-
-## 📦 Installation
-
-### Step 1: Download the Project
-```bash
-# Option 1: Clone the repository
-git clone https://github.com/yourusername/image-slider.git
-
-# Option 2: Download ZIP file
-# Extract the ZIP file to your desired location
-```
-
-### Step 2: File Structure
-Make sure you have the following file:
-```
-image-slider/
-│
-├── index.html          # Main HTML file (contains CSS and JS)
-└── README.md          # This file
-```
-
-### Step 3: Open in Browser
-1. Navigate to the project folder
-2. Double-click `index.html` or right-click and select "Open with Browser"
-3. The slider will load automatically!
-
-**No server required!** This project runs entirely in the browser.
-
-## 🎯 Usage
 
 ### Basic Navigation
 
@@ -216,3 +181,10 @@ In the CSS section:
 - **Desktop** (769px+): Full-size slider (500px height)
 - **Tablet** (481px - 768px): Medium slider (350px height)
 - **Mobile** (≤480px): Compact slider (250px height)
+
+
+##👨‍💻 Author
+
+Rishabh Kumar
+🎓 CSE Student | 💼 Intern at Unified Mentor
+📧 Email: rishabhdhoni9694@gmail.com
